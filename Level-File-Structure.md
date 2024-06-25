@@ -14,7 +14,7 @@ XX OO TT NN NN NN NN NN NN NN NN NN NN NN NN NN
 NN NN SS SS 
 ```
 
-- `SS`: Separator, always 00.
+- `SS`: Separator, always `0x00`.
 - `XX`: Block Type
   - `0x00` empty block
   - `0x01` spinner
