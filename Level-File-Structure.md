@@ -41,7 +41,7 @@ NN NN SS SS
   - `0x16` dropper
   - `0x17` next ball
   - higher defaults to empty block
-- `YY: Block Arguments
+- `YY`: Block Arguments
   - `0x00` none
   - `0x01` pink
   - `0x02` yellow
