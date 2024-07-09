@@ -1,0 +1,53 @@
+# General
+
+### Pink
+
+Used in pink balls, filters and changers; and teleporter arrows.
+
+![Pink](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/daae904d-01e5-454f-a140-3d1595f9bbf2)
+  
+### Yellow
+
+Used in yellow balls, filters, and changers; bumper arrow, free moves indicators, sand-clocks, spinner explosions, and the cursor.
+
+![Yellow](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/d11d1652-a436-4930-8c4f-ed6754b7d1bf)
+
+### Blue
+
+Used in blue balls, filters and changers; and used moves indicators.
+
+![Blue](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/cecbb23d-9afa-47e1-9ae0-a9745f11cd03)
+
+### Green
+
+Used in green balls, filters and changers; and the cursor.
+
+![Green](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/d82b16e4-be3a-4581-9457-1a9455a486cd)
+
+### Metal
+
+Used in spinners, traffic lights, color jobs, sand-clocks, teleporters, filters, indicators, UI elements, and rail guides in Graphic Set 1.
+
+![Metal](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/608c3ee2-fd80-4749-9fe4-ae179837d853)
+
+# Graphic Sets
+
+### Graphic Set 1
+
+![Graphic Set 1](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/5eb27502-1e8c-4833-945c-51bfdaf24d75)
+
+### Graphic Set 2
+
+![Graphic Set 2](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/11b8bde5-9056-40b2-904f-5c5f52d95b50)
+
+### Graphic Set 3
+
+![Graphic Set 3](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/78c38cc3-b746-43bb-9d2b-8e57e0dbd44a)
+
+### Graphic Set 4
+
+![Graphic Set 4](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/e2f49708-ee53-47ac-8240-9900b022a9fd)
+
+# [Hansi ist doof](https://tcrf.net/Logical_(Amiga)#Title_screen_art)
+
+![Hansi ist doof](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/f3978f33-242e-45e2-a1b4-050db2ae6697)
