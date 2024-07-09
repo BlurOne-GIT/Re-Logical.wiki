@@ -48,6 +48,20 @@ Used in spinners, traffic lights, color jobs, sand-clocks, teleporters, filters,
 
 ![Graphic Set 4](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/e2f49708-ee53-47ac-8240-9900b022a9fd)
 
+# Title / Credit Screen
+
+### Background
+
+![Background](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/9cd2f97a-aaf8-47b5-9fc5-c7b6fa4c8a2f)
+
+### Glass
+
+![Glass](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/7e73db43-6f83-4149-8c98-7d1c06254a54)
+
+### Light
+
+![Light](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/f94be661-3355-48e6-a4fd-da35d2edbce2)
+
 # [Hansi ist doof](https://tcrf.net/Logical_(Amiga)#Title_screen_art)
 
 ![Hansi ist doof](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/f3978f33-242e-45e2-a1b4-050db2ae6697)
