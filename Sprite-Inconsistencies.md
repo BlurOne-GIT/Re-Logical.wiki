@@ -30,3 +30,16 @@ The spinner from the first Graphic Set has two problems. The first one has the d
 | Sprite sheet | In-game | Intended |
 | :---: | :---: | :---: |
 | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/8dc5e357-1bf7-43d9-adda-5cef0d2af6dc) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/3871fef8-387a-4446-990d-8dab664ded0d) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/616f2a32-725a-4f6a-aa64-7994c0bad3c2) |
+
+### Vertical and Horizontal Pipe Alternatives
+
+The vertical and horizontal pipes from the first Graphic Set are missing their alternativa sprite (in the sprite sheet they look exactly the same as the default sprite).
+
+| | Default | Alternative (intended) |
+| :---: | :---: | :---: |
+| Reference | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/c93528f8-35cc-4671-a6f9-ae5f4123db19) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/436f67eb-49e0-421a-98f6-d3d7a5d602ee) |
+| Vertical | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/42ef9540-4553-409c-a91b-c25a446bd73d) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/9a265087-6754-4e47-821e-fa3d0917f08b) |
+| Horizontal | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/68688883-49dd-4ff6-b790-8d5618a732e1) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/4f8dc8f2-f710-4337-a809-a27e4c32f434) |
+
+
+
