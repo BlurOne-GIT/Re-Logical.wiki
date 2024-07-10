@@ -11,6 +11,14 @@ In-game, the border used for the next ball indicator and the bumpers is missing 
 | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/87ded148-3ffe-410d-ab70-9abfee476fc7) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/c5ff805c-0742-4a1e-b99a-4b118636bbd9) |
 | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/9492080c-5075-4729-aec3-739e4d4a6e5a) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/c82af771-caf3-488b-98ec-9c64e50bd6d6) |
 
+### Cross teleporter
+In the sprite sheet, the cross teleporter does not exist, it is made in real time by rendering the horizontal arrows on top of the vertical teleporter. However, the horizontal arrows are badly cropped.
+
+| In-game | Intended |
+| :---: | :---: |
+| ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/9b18b980-62c4-49e4-89b8-0fb03183c26f) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/89ac85d4-08c3-4547-ad35-1d9540096d55) |
+
+
 # Graphic Set Specific
 
 ## Graphic Set 1
