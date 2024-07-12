@@ -1,4 +1,10 @@
+# Specifics
+
+Logical was developed with the [Commodore Amiga 500](https://theamigamuseum.com/amiga-models/amiga-500/) and later the [Commodore CDTV](https://theamigamuseum.com/amiga-models/cdtv/) in mind—both of which used [OCS](https://theamigamuseum.com/the-hardware/the-ocs-chipset/)/[ECS](https://theamigamuseum.com/the-hardware/the-ecs-chipset/). To display 64 different colors simultaneously instead of only 32, the game utilizes the [EHB mode](https://en.wikipedia.org/wiki/Amiga_Halfbrite_mode). However, when running the game on an [AGA](https://theamigamuseum.com/the-hardware/the-aga-chipset/), a difference arises due to how [EHB](https://en.wikipedia.org/wiki/Amiga_Halfbrite_mode) works. This chipset doubles the color definition, going from 12-bit RGB to 24-bit RGB. As a result, dividing the color value #333 yields #191919 instead of #111, resulting in a distinct image. Therefore, the colors listed below and used in Re-Logical will align with those displayed on an [OCS](https://theamigamuseum.com/the-hardware/the-ocs-chipset/)/[ECS](https://theamigamuseum.com/the-hardware/the-ecs-chipset/) system, as those were the original targets.
+
 # General
+
+These are color palettes for colors shared independently from the Graphic Set.
 
 ### Pink
 
@@ -31,6 +37,8 @@ Used in spinners, traffic lights, color jobs, sand-clocks, teleporters, filters,
 ![Metal](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/608c3ee2-fd80-4749-9fe4-ae179837d853)
 
 # Graphic Sets
+
+These are color palettes of the colors that change between graphic sets and are used for tiles and backgrounds.
 
 ### Graphic Set 1
 
