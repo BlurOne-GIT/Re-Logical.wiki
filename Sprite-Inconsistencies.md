@@ -18,6 +18,20 @@ In the sprite sheet, the cross teleporter does not exist, it is made in real tim
 | :---: | :---: |
 | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/9b18b980-62c4-49e4-89b8-0fb03183c26f) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/89ac85d4-08c3-4547-ad35-1d9540096d55) |
 
+### Explosions
+
+Spinner explosions in all of the graphic sets have pixel inconsistencies.
+
+| In-game | Intended |
+| :---: | :---: |
+| ![image](https://github.com/user-attachments/assets/e8d66e9e-92a5-40a0-9dfe-0b2347669922) | ![image](https://github.com/user-attachments/assets/4e873a8b-d718-42fe-be2f-78eacc83d562) |
+| ![image](https://github.com/user-attachments/assets/a6d5a2c1-a5b7-45cf-87f4-ca3d0d09bb16) | ![image](https://github.com/user-attachments/assets/66582513-2a6f-4c37-a081-d62a94e5b720) |
+| ![image](https://github.com/user-attachments/assets/4c378a8e-ebe7-442d-a63a-aab17b741c2d) | ![image](https://github.com/user-attachments/assets/2e8982d2-4b00-4124-a348-e7de6962634c) |
+| ![image](https://github.com/user-attachments/assets/126976bc-b953-49d6-9284-1a9547956581) | ![image](https://github.com/user-attachments/assets/90f999da-4895-4598-ac2d-029ffb06a277) |
+| ![image](https://github.com/user-attachments/assets/989f9dcc-6df2-4f3b-be29-0706591b1b35) | ![image](https://github.com/user-attachments/assets/7759b96d-8e89-4eac-be6e-2b42c9b9e9db) |
+| ![image](https://github.com/user-attachments/assets/bd179558-bf53-43f2-8514-3b7a7219690e) | ![image](https://github.com/user-attachments/assets/a7ef41f2-cc44-485c-b9e5-a65b954ca5e4) |
+| ![image](https://github.com/user-attachments/assets/6a3fe2f7-ed11-48da-b0d3-be010d807f89) | ![image](https://github.com/user-attachments/assets/590c6f60-8cfb-4959-904b-331c8d02f1dc) |
+
 
 # Graphic Set Specific
 
