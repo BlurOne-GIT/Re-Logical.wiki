@@ -33,7 +33,7 @@ This level includes the Intended fixes and goes further by addressing inconsiste
 
 Spinner explosions in all of the graphic sets have pixel inconsistencies.
 
-| In-game | Intended |
+| In-game | Refined |
 | :---: | :---: |
 | ![image](https://github.com/user-attachments/assets/e8d66e9e-92a5-40a0-9dfe-0b2347669922) | ![image](https://github.com/user-attachments/assets/4e873a8b-d718-42fe-be2f-78eacc83d562) |
 | ![image](https://github.com/user-attachments/assets/a6d5a2c1-a5b7-45cf-87f4-ca3d0d09bb16) | ![image](https://github.com/user-attachments/assets/66582513-2a6f-4c37-a081-d62a94e5b720) |
@@ -48,7 +48,7 @@ Spinner explosions in all of the graphic sets have pixel inconsistencies.
 
 The spinner from the first Graphic Set has two problems. The first one has the darkest shade of color replaced by transparent, seen as black in-game. The second and lesser one is an incorrectly placed pixel at the top left, inconsistent with the background of the regular block. In-game, this problem is fixed upon exploding the spinner because of the exploded layer, which does not have that erroneous pixel.
 
-| Sprite sheet | In-game | Intended |
+| Sprite sheet | In-game | Refined |
 | :---: | :---: | :---: |
 | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/8dc5e357-1bf7-43d9-adda-5cef0d2af6dc) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/3871fef8-387a-4446-990d-8dab664ded0d) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/616f2a32-725a-4f6a-aa64-7994c0bad3c2) |
 <br/>
@@ -60,7 +60,7 @@ This level combines the Intended and Fixed fixes. Additionally, it introduces ch
 
 The vertical and horizontal pipes from the first Graphic Set are missing their alternativa sprite (in the sprite sheet they look exactly the same as the default sprite).
 
-| | Default | Alternative (intended) |
+| | Default | Alternative (Remastered) |
 | :---: | :---: | :---: |
 | Reference | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/c93528f8-35cc-4671-a6f9-ae5f4123db19) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/436f67eb-49e0-421a-98f6-d3d7a5d602ee) |
 | Vertical | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/42ef9540-4553-409c-a91b-c25a446bd73d) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/9a265087-6754-4e47-821e-fa3d0917f08b) |
