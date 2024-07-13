@@ -16,6 +16,7 @@ In-game, the border used for the next ball indicator and the bumpers is missing 
 | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/f1396c01-fc79-4811-8368-7537f1a49744) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/513cfe3f-65e5-4a59-9fdd-314d8df0fcf1) |
 | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/87ded148-3ffe-410d-ab70-9abfee476fc7) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/c5ff805c-0742-4a1e-b99a-4b118636bbd9) |
 | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/9492080c-5075-4729-aec3-739e4d4a6e5a) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/c82af771-caf3-488b-98ec-9c64e50bd6d6) |
+<br/>
 
 ### Cross teleporter
 In the sprite sheet, the cross teleporter does not exist, it is made in real time by rendering the horizontal arrows on top of the vertical teleporter. However, the horizontal arrows are badly cropped.
@@ -23,6 +24,7 @@ In the sprite sheet, the cross teleporter does not exist, it is made in real tim
 | In-game | Intended |
 | :---: | :---: |
 | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/9b18b980-62c4-49e4-89b8-0fb03183c26f) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/89ac85d4-08c3-4547-ad35-1d9540096d55) |
+<br/>
 
 # Refined
 This level includes the Intended fixes and goes further by addressing inconsistencies in sprite appearance within the sprite sheet. It corrects issues such as stray, missing, or misplaced pixels.
@@ -40,6 +42,7 @@ Spinner explosions in all of the graphic sets have pixel inconsistencies.
 | ![image](https://github.com/user-attachments/assets/989f9dcc-6df2-4f3b-be29-0706591b1b35) | ![image](https://github.com/user-attachments/assets/7759b96d-8e89-4eac-be6e-2b42c9b9e9db) |
 | ![image](https://github.com/user-attachments/assets/bd179558-bf53-43f2-8514-3b7a7219690e) | ![image](https://github.com/user-attachments/assets/a7ef41f2-cc44-485c-b9e5-a65b954ca5e4) |
 | ![image](https://github.com/user-attachments/assets/6a3fe2f7-ed11-48da-b0d3-be010d807f89) | ![image](https://github.com/user-attachments/assets/590c6f60-8cfb-4959-904b-331c8d02f1dc) |
+<br/>
 
 ### Spinner
 
@@ -48,6 +51,7 @@ The spinner from the first Graphic Set has two problems. The first one has the d
 | Sprite sheet | In-game | Intended |
 | :---: | :---: | :---: |
 | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/8dc5e357-1bf7-43d9-adda-5cef0d2af6dc) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/3871fef8-387a-4446-990d-8dab664ded0d) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/616f2a32-725a-4f6a-aa64-7994c0bad3c2) |
+<br/>
 
 # Remastered
 This level combines the Intended and Fixed fixes. Additionally, it introduces changes worthy of a remaster, such as complete backgrounds, added variants for previously missing sprites, and symmetry improvements.
@@ -61,3 +65,4 @@ The vertical and horizontal pipes from the first Graphic Set are missing their a
 | Reference | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/c93528f8-35cc-4671-a6f9-ae5f4123db19) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/436f67eb-49e0-421a-98f6-d3d7a5d602ee) |
 | Vertical | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/42ef9540-4553-409c-a91b-c25a446bd73d) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/9a265087-6754-4e47-821e-fa3d0917f08b) |
 | Horizontal | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/68688883-49dd-4ff6-b790-8d5618a732e1) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/4f8dc8f2-f710-4337-a809-a27e4c32f434) |
+<br/>
