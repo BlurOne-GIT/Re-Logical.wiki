@@ -1,6 +1,12 @@
-# Common
+# Fidelity Levels
 
-These sprite inconsistencies are present independently of the Graphic Set.
+In Re-Logical, the player has the option to customize the visual fidelity compared to the original game, and how much of it will be fixed. There are four of these fidelity levels, listed with their fixes below.
+
+# Faithful
+The game will faithfully replicate the original, with no modifications or fixes applied.
+
+# Intended
+This level addresses discrepancies between how sprites appear in the sprite sheet or other platforms versus in-game. Sprites remain unaltered from their original sheet appearance. This is the default fidelity level.
 
 ### Holder
 In-game, the border used for the next ball indicator and the bumpers is missing the first row of pixels from the full sprite, which we can see in the sprite sheet.
@@ -18,6 +24,9 @@ In the sprite sheet, the cross teleporter does not exist, it is made in real tim
 | :---: | :---: |
 | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/9b18b980-62c4-49e4-89b8-0fb03183c26f) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/89ac85d4-08c3-4547-ad35-1d9540096d55) |
 
+# Refined
+This level includes the Intended fixes and goes further by addressing inconsistencies in sprite appearance within the sprite sheet. It corrects issues such as stray, missing, or misplaced pixels.
+
 ### Explosions
 
 Spinner explosions in all of the graphic sets have pixel inconsistencies.
@@ -32,11 +41,6 @@ Spinner explosions in all of the graphic sets have pixel inconsistencies.
 | ![image](https://github.com/user-attachments/assets/bd179558-bf53-43f2-8514-3b7a7219690e) | ![image](https://github.com/user-attachments/assets/a7ef41f2-cc44-485c-b9e5-a65b954ca5e4) |
 | ![image](https://github.com/user-attachments/assets/6a3fe2f7-ed11-48da-b0d3-be010d807f89) | ![image](https://github.com/user-attachments/assets/590c6f60-8cfb-4959-904b-331c8d02f1dc) |
 
-
-# Graphic Set Specific
-
-## Graphic Set 1
-
 ### Spinner
 
 The spinner from the first Graphic Set has two problems. The first one has the darkest shade of color replaced by transparent, seen as black in-game. The second and lesser one is an incorrectly placed pixel at the top left, inconsistent with the background of the regular block. In-game, this problem is fixed upon exploding the spinner because of the exploded layer, which does not have that erroneous pixel.
@@ -44,6 +48,9 @@ The spinner from the first Graphic Set has two problems. The first one has the d
 | Sprite sheet | In-game | Intended |
 | :---: | :---: | :---: |
 | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/8dc5e357-1bf7-43d9-adda-5cef0d2af6dc) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/3871fef8-387a-4446-990d-8dab664ded0d) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/616f2a32-725a-4f6a-aa64-7994c0bad3c2) |
+
+# Remastered
+This level combines the Intended and Fixed fixes. Additionally, it introduces changes worthy of a remaster, such as complete backgrounds, added variants for previously missing sprites, and symmetry improvements.
 
 ### Vertical and Horizontal Pipe Alternatives
 
@@ -54,6 +61,3 @@ The vertical and horizontal pipes from the first Graphic Set are missing their a
 | Reference | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/c93528f8-35cc-4671-a6f9-ae5f4123db19) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/436f67eb-49e0-421a-98f6-d3d7a5d602ee) |
 | Vertical | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/42ef9540-4553-409c-a91b-c25a446bd73d) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/9a265087-6754-4e47-821e-fa3d0917f08b) |
 | Horizontal | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/68688883-49dd-4ff6-b790-8d5618a732e1) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/4f8dc8f2-f710-4337-a809-a27e4c32f434) |
-
-
-
