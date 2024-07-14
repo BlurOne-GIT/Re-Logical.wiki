@@ -21,25 +21,25 @@ NN NN SS SS
   - `0x02` horizontal pipe
   - `0x03` vertical pipe
   - `0x04` cross pipe
-  - `0x05` horizontal filter (takes args)
-  - `0x06` vertical filter (takes args)
-  - `0x07` cross filter (takes args)
-  - `0x08` horizontal tp
-  - `0x09` vertical tp
-  - `0x0A` cross tp
-  - `0x0B` horizontal changer (takes args)
-  - `0x0C` vertical changer (takes args)
-  - `0x0D` cross changer (takes args)
-  - `0x0E` right bumper
-  - `0x0F` left bumper
-  - `0x10` up bumper
-  - `0x11` down bumper
-  - `0x12` moves
-  - `0x13` sandclock
-  - `0x14` color job
-  - `0x15` traffic light (takes args)
+  - `0x05` horizontal colour stopper (takes args)
+  - `0x06` vertical colour stopper (takes args)
+  - `0x07` cross colour stopper (takes args)
+  - `0x08` horizontal teleporter
+  - `0x09` vertical teleporter
+  - `0x0A` cross teleporter
+  - `0x0B` horizontal colour changer (takes args)
+  - `0x0C` vertical colour changer (takes args)
+  - `0x0D` cross colour changer (takes args)
+  - `0x0E` right direction arrow
+  - `0x0F` left direction arrow
+  - `0x10` up direction arrow
+  - `0x11` down direction arrow
+  - `0x12` marble display
+  - `0x13` hour-glass
+  - `0x14` colour handicap
+  - `0x15` traffic lights (takes args)
   - `0x16` dropper
-  - `0x17` next ball
+  - `0x17` colour forecast
   - higher defaults to empty block
 - `YY`: Block Arguments
   - `0x00` none
