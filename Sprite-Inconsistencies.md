@@ -9,7 +9,7 @@ The game will faithfully replicate the original, with no modifications or fixes 
 This level addresses discrepancies between how sprites appear in the sprite sheet or other platforms versus in-game. Sprites remain unaltered from their original sheet appearance. This is the default fidelity level.
 
 ### Holder
-In-game, the border used for the next ball indicator and the bumpers is missing the first row of pixels from the full sprite, which we can see in the sprite sheet.
+In-game, the border used for the colour forecast and the directional arrows is missing the first row of pixels from the full sprite, which we can see in the sprite sheet.
 
 | In-game | Intended |
 | :---: | :---: |
