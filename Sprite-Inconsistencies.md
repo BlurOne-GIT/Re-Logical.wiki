@@ -26,6 +26,14 @@ In the sprite sheet, the cross teleporter does not exist, it is made in real tim
 | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/9b18b980-62c4-49e4-89b8-0fb03183c26f) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/89ac85d4-08c3-4547-ad35-1d9540096d55) |
 <br/>
 
+### Hour-glass falling sand
+There is a one pixel gap between the sand stored in the top bulb and the stream of falling sand in the bottom bulb. The stream can be seen correctly drawn in the DOS version of Log!cal.
+
+| DOS | In-game | Intended |
+| :-: | :-----: | :------: |
+| ![image](https://github.com/user-attachments/assets/28a06776-7527-4210-b68c-3ae5d788784a) | ![image](https://github.com/user-attachments/assets/ad766e2a-6c85-443d-978d-4866ccb87a43) | ![image](https://github.com/user-attachments/assets/9d5dd154-04ec-4d05-82d0-b4dd8384e365) |
+<br/>
+
 # Refined
 This level includes the Intended fixes and goes further by addressing inconsistencies in sprite appearance within the sprite sheet. It corrects issues such as stray, missing, or misplaced pixels.
 
@@ -51,6 +59,14 @@ The spinner from the first Graphic Set has two problems. The first one has the d
 | Sprite sheet | In-game | Refined |
 | :---: | :---: | :---: |
 | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/8dc5e357-1bf7-43d9-adda-5cef0d2af6dc) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/3871fef8-387a-4446-990d-8dab664ded0d) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/616f2a32-725a-4f6a-aa64-7994c0bad3c2) |
+<br/>
+
+### Hour-glass
+In the hour-glass from the first Graphic Set, the bottom bulb's light reflection is vertically offset by a pixel.
+
+| Reference | Full | Empty | Refined |
+| :-------: | :--: | :---: | :-----: |
+| ![image](https://github.com/user-attachments/assets/dd772e90-b89a-4128-b34e-141d6f25a82e) | ![image](https://github.com/user-attachments/assets/b7ffa46b-6808-4414-9746-c6ded830cb8c) | ![image](https://github.com/user-attachments/assets/ada7902e-4c2e-49fd-8ac8-010a75f5a7e8) | ![image](https://github.com/user-attachments/assets/cbfd9698-1849-42c1-b37e-9f3d440fbf1a) |
 <br/>
 
 # Remastered
