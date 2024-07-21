@@ -8,31 +8,31 @@ These are color palettes for colors shared independently from the Graphic Set.
 
 ### Pink
 
-Used in pink balls, filters and changers; and teleporter arrows.
+Used in pink balls, stoppers and changers; and teleporter arrows.
 
 ![Pink](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/daae904d-01e5-454f-a140-3d1595f9bbf2)
   
 ### Yellow
 
-Used in yellow balls, filters, and changers; bumper arrow, free moves indicators, sand-clocks, spinner explosions, and the cursor.
+Used in yellow balls, stoppers, and changers; directional arrows, free slots in marble displays, hour-glasses, spinner explosions, and the cursor.
 
 ![Yellow](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/d11d1652-a436-4930-8c4f-ed6754b7d1bf)
 
 ### Blue
 
-Used in blue balls, filters and changers; and used moves indicators.
+Used in blue balls, stoppers and changers; and used slots in marble displays.
 
 ![Blue](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/cecbb23d-9afa-47e1-9ae0-a9745f11cd03)
 
 ### Green
 
-Used in green balls, filters and changers; and the cursor.
+Used in green balls, stoppers and changers; and the cursor.
 
 ![Green](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/d82b16e4-be3a-4581-9457-1a9455a486cd)
 
 ### Metal
 
-Used in spinners, traffic lights, color jobs, sand-clocks, teleporters, filters, indicators, UI elements, and rail guides in Graphic Set 1.
+Used in spinners, traffic lights, colour handicaps, hour-glasses, teleporters, stoppers, indicators, UI elements, and rail guides in Graphic Set 1.
 
 ![Metal](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/608c3ee2-fd80-4749-9fe4-ae179837d853)
 
