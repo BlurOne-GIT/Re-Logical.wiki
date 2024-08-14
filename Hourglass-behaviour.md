@@ -7,8 +7,8 @@ Green for manual value, blue for actual value:
 xychart-beta
     title "Times according to manual"
     x-axis "Input" 1 --> 10
-    y-axis "Time (in cycles)" 0 --> 11
-    bar "actual" [2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    y-axis "Time (in cycles)" 0 --> 10
+    bar "actual" [2, 3, 4, 5, 6, 7, 8, 9, 10, 10]
     bar "manual" [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 ```
 
