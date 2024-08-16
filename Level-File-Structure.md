@@ -1,6 +1,6 @@
 ## (*.dat) extension
 
-File made of 99 level blocks, each level block contains 116 bytes, making the file 11484 bytes long. If a level is empty, all values are `0x00`; thus all Level files should be the same size.
+File made of 99 level blocks, each level block contains 100 bytes. If a level is empty, all values are `0x00`; thus all Level files should be the same size. Said size should be of 9900 bytes, however, it seems as if there was an extra unused level slot, making the file 10000 bytes long.
 
 ## Level block
 
