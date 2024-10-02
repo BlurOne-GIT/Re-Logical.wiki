@@ -5,7 +5,7 @@ File made of 99 level blocks, each level block contains 100 bytes. If a level is
 ## Level block
 
 ```
-SS SS XX YY XX YY XX YY XX YY XX YY XX YY XX YY
+SS UU XX YY XX YY XX YY XX YY XX YY XX YY XX YY
 XX YY XX YY XX YY XX YY XX YY XX YY XX YY XX YY
 XX YY XX YY XX YY XX YY XX YY XX YY XX YY XX YY
 XX YY XX YY XX YY XX YY XX YY XX YY XX YY XX YY
@@ -15,6 +15,28 @@ NN NN SS SS
 ```
 
 - `SS`: Separator, always `0x00`.
+- `UU`: Unknown, previously thought to be an `SS` block because of it frequently being `0x00`. More research needed.
+  <details>
+    <summary>Non 0 values per level:</summary>
+
+    - Level `06`: `01`/`0x01`/`0b00000001`
+    - Level `10`: `01`/`0x01`/`0b00000001`
+    - Level `27`: `01`/`0x01`/`0b00000001`
+    - Level `36`: `14`/`0x0E`/`0b00001110`
+    - Level `50`: `01`/`0x01`/`0b00000001`
+    - Level `60`: `17`/`0x11`/`0b00010001`
+    - Level `79`: `14`/`0x0E`/`0b00001110`
+    - Level `83`: `01`/`0x01`/`0b00000001`
+    - Level `84`: `01`/`0x01`/`0b00000001`
+    - Level `85`: `01`/`0x01`/`0b00000001`
+    - Level `87`: `01`/`0x01`/`0b00000001`
+    - Level `89`: `01`/`0x01`/`0b00000001`
+    - Level `91`: `17`/`0x11`/`0b00010001`
+    - Level `95`: `01`/`0x01`/`0b00000001`
+    - Level `96`: `01`/`0x01`/`0b00000001`
+    - Level `97`: `01`/`0x01`/`0b00000001`
+
+  </details>
 - `XX`: Block Type
   - `0x00` empty block
   - `0x01` spinner
