@@ -34,6 +34,14 @@ There is a one pixel gap between the sand stored in the top bulb and the stream 
 | ![image](https://github.com/user-attachments/assets/28a06776-7527-4210-b68c-3ae5d788784a) | ![image](https://github.com/user-attachments/assets/ad766e2a-6c85-443d-978d-4866ccb87a43) | ![image](https://github.com/user-attachments/assets/9d5dd154-04ec-4d05-82d0-b4dd8384e365) |
 <br/>
 
+### Colour Changer's Shadow
+All shadows are the same size as the object, and are offset 4 pixels down and 3 pixels right. However, for the Colour Changer, the shadow is 10x10 instead of 12x12 and offset by 6 pixels both down and right.
+
+| In-game | Intended |
+| :-----: | :------: |
+| ![image](https://github.com/user-attachments/assets/89a80a60-a6c8-4fcb-9dee-fc768072cb9c) | ![image](https://github.com/user-attachments/assets/a346e1d9-8b2a-4cdf-876a-22af01937c0e) |
+
+
 # Refined
 This level includes the Intended fixes and goes further by addressing inconsistencies in sprite appearance within the sprite sheet. It corrects issues such as stray, missing, or misplaced pixels.
 
@@ -47,6 +55,7 @@ Spinner explosions in all of the graphic sets have pixel inconsistencies.
 | ![image](https://github.com/user-attachments/assets/a6d5a2c1-a5b7-45cf-87f4-ca3d0d09bb16) | ![image](https://github.com/user-attachments/assets/66582513-2a6f-4c37-a081-d62a94e5b720) |
 | ![image](https://github.com/user-attachments/assets/4c378a8e-ebe7-442d-a63a-aab17b741c2d) | ![image](https://github.com/user-attachments/assets/2e8982d2-4b00-4124-a348-e7de6962634c) |
 | ![image](https://github.com/user-attachments/assets/126976bc-b953-49d6-9284-1a9547956581) | ![image](https://github.com/user-attachments/assets/90f999da-4895-4598-ac2d-029ffb06a277) |
+| ![image](https://github.com/user-attachments/assets/cac61e0e-6fba-49a3-9e19-82f3c6298098) | ![image](https://github.com/user-attachments/assets/b3af0b25-7e5d-40e7-ad9e-10e40dd15d37) |
 | ![image](https://github.com/user-attachments/assets/989f9dcc-6df2-4f3b-be29-0706591b1b35) | ![image](https://github.com/user-attachments/assets/7759b96d-8e89-4eac-be6e-2b42c9b9e9db) |
 | ![image](https://github.com/user-attachments/assets/bd179558-bf53-43f2-8514-3b7a7219690e) | ![image](https://github.com/user-attachments/assets/a7ef41f2-cc44-485c-b9e5-a65b954ca5e4) |
 | ![image](https://github.com/user-attachments/assets/6a3fe2f7-ed11-48da-b0d3-be010d807f89) | ![image](https://github.com/user-attachments/assets/590c6f60-8cfb-4959-904b-331c8d02f1dc) |
@@ -71,17 +80,6 @@ In the hour-glass from the first Graphic Set, the bottom bulb's light reflection
 
 # Remastered
 This level combines the Intended and Fixed fixes. Additionally, it introduces changes worthy of a remaster, such as complete backgrounds, added variants for previously missing sprites, and symmetry improvements.
-
-### Vertical and Horizontal Pipe Alternatives
-
-The vertical and horizontal pipes from the first Graphic Set are missing their alternativa sprite (in the sprite sheet they look exactly the same as the default sprite).
-
-|     | Default | Alternative (Remastered) |
-| :-: | :-----: | :----------------------: |
-| Reference | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/c93528f8-35cc-4671-a6f9-ae5f4123db19) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/436f67eb-49e0-421a-98f6-d3d7a5d602ee) |
-| Vertical | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/42ef9540-4553-409c-a91b-c25a446bd73d) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/9a265087-6754-4e47-821e-fa3d0917f08b) |
-| Horizontal | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/68688883-49dd-4ff6-b790-8d5618a732e1) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/4f8dc8f2-f710-4337-a809-a27e4c32f434) |
-<br/>
 
 ### Explosions
 When the explosion is at its maximum size, the size of the sprite is not enough to contain some of the outer pixels.
