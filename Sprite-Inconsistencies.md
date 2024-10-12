@@ -11,8 +11,8 @@ This level addresses discrepancies between how sprites appear in the sprite shee
 ### Holder
 In-game, the border used for the colour forecast and the directional arrows is missing the first row of pixels from the full sprite, which we can see in the sprite sheet.
 
-| In-game | Intended |
-| :-----: | :------: |
+| Faithful | Intended |
+| :------: | :------: |
 | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/f1396c01-fc79-4811-8368-7537f1a49744) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/513cfe3f-65e5-4a59-9fdd-314d8df0fcf1) |
 | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/87ded148-3ffe-410d-ab70-9abfee476fc7) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/c5ff805c-0742-4a1e-b99a-4b118636bbd9) |
 | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/9492080c-5075-4729-aec3-739e4d4a6e5a) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/c82af771-caf3-488b-98ec-9c64e50bd6d6) |
@@ -21,24 +21,24 @@ In-game, the border used for the colour forecast and the directional arrows is m
 ### Cross teleporter
 In the sprite sheet, the cross teleporter does not exist, it is made in real time by rendering the horizontal arrows on top of the vertical teleporter. However, the horizontal arrows are badly cropped.
 
-| In-game | Intended |
-| :-----: | :------: |
+| Faithful | Intended |
+| :------: | :------: |
 | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/9b18b980-62c4-49e4-89b8-0fb03183c26f) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/89ac85d4-08c3-4547-ad35-1d9540096d55) |
 <br/>
 
 ### Hour-glass falling sand
 There is a one pixel gap between the sand stored in the top bulb and the stream of falling sand in the bottom bulb. The stream can be seen correctly drawn in the DOS version of Log!cal.
 
-| DOS | In-game | Intended |
-| :-: | :-----: | :------: |
+| DOS (Reference) | Faithful | Intended |
+| :-------------: | :------: | :------: |
 | ![image](https://github.com/user-attachments/assets/28a06776-7527-4210-b68c-3ae5d788784a) | ![image](https://github.com/user-attachments/assets/ad766e2a-6c85-443d-978d-4866ccb87a43) | ![image](https://github.com/user-attachments/assets/9d5dd154-04ec-4d05-82d0-b4dd8384e365) |
 <br/>
 
 ### Colour Changer's Shadow
 All shadows are the same size as the object, and are offset 4 pixels down and 3 pixels right. However, for the Colour Changer, the shadow is 10x10 instead of 12x12 and offset by 6 pixels both down and right.
 
-| In-game | Intended |
-| :-----: | :------: |
+| Faithful | Intended |
+| :------: | :------: |
 | ![image](https://github.com/user-attachments/assets/89a80a60-a6c8-4fcb-9dee-fc768072cb9c) | ![image](https://github.com/user-attachments/assets/a346e1d9-8b2a-4cdf-876a-22af01937c0e) |
 
 
@@ -49,8 +49,8 @@ This level includes the Intended fixes and goes further by addressing inconsiste
 
 Spinner explosions in all of the graphic sets have pixel inconsistencies.
 
-| In-game | Refined |
-| :-----: | :-----: |
+| Faithful | Refined |
+| :------: | :-----: |
 | ![image](https://github.com/user-attachments/assets/e8d66e9e-92a5-40a0-9dfe-0b2347669922) | ![image](https://github.com/user-attachments/assets/4e873a8b-d718-42fe-be2f-78eacc83d562) |
 | ![image](https://github.com/user-attachments/assets/a6d5a2c1-a5b7-45cf-87f4-ca3d0d09bb16) | ![image](https://github.com/user-attachments/assets/66582513-2a6f-4c37-a081-d62a94e5b720) |
 | ![image](https://github.com/user-attachments/assets/4c378a8e-ebe7-442d-a63a-aab17b741c2d) | ![image](https://github.com/user-attachments/assets/2e8982d2-4b00-4124-a348-e7de6962634c) |
@@ -65,16 +65,16 @@ Spinner explosions in all of the graphic sets have pixel inconsistencies.
 
 The spinner from the first Graphic Set has two problems. The first one has the darkest shade of color replaced by transparent, seen as black in-game. The second and lesser one is an incorrectly placed pixel at the top left, inconsistent with the background of the regular block. In-game, this problem is fixed upon exploding the spinner because of the exploded layer, which does not have that erroneous pixel.
 
-| Sprite sheet | In-game | Refined |
-| :----------: | :-----: | :-----: |
+| Sprite sheet (Faithful) | In-game (Faithful) | Refined |
+| :---------------------: | :----------------: | :-----: |
 | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/8dc5e357-1bf7-43d9-adda-5cef0d2af6dc) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/3871fef8-387a-4446-990d-8dab664ded0d) | ![image](https://github.com/BlurOne-GIT/Re-Logical/assets/61806094/616f2a32-725a-4f6a-aa64-7994c0bad3c2) |
 <br/>
 
 ### Hour-glass
 In the hour-glass from the first Graphic Set, the bottom bulb's light reflection is vertically offset by a pixel.
 
-| Reference | Full | Empty | Refined |
-| :-------: | :--: | :---: | :-----: |
+| Reference | Full | Empty (Faithful) | Refined |
+| :-------: | :--: | :--------------: | :-----: |
 | ![image](https://github.com/user-attachments/assets/dd772e90-b89a-4128-b34e-141d6f25a82e) | ![image](https://github.com/user-attachments/assets/b7ffa46b-6808-4414-9746-c6ded830cb8c) | ![image](https://github.com/user-attachments/assets/ada7902e-4c2e-49fd-8ac8-010a75f5a7e8) | ![image](https://github.com/user-attachments/assets/cbfd9698-1849-42c1-b37e-9f3d440fbf1a) |
 <br/>
 
